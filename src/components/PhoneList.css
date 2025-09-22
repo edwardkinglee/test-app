@@ -1,0 +1,89 @@
+.phone-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.phone-list-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.phone-list-header h1 {
+  font-size: 2.5em;
+  color: #1a1a1a;
+  margin: 0 0 12px 0;
+  font-weight: 700;
+}
+
+.phone-list-header p {
+  font-size: 1.1em;
+  color: #666;
+  margin: 0;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.search-results {
+  font-size: 1em !important;
+  color: #2563eb !important;
+  font-weight: 600 !important;
+  margin-top: 16px !important;
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.no-results p:first-child {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.no-results p:last-child {
+  font-size: 1em;
+  color: #6b7280;
+}
+
+.phone-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  padding: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .phone-list-container {
+    padding: 16px;
+  }
+  
+  .phone-list-header h1 {
+    font-size: 2em;
+  }
+  
+  .phone-list-header p {
+    font-size: 1em;
+    padding: 0 16px;
+  }
+  
+  .phone-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .phone-list-header h1 {
+    font-size: 1.8em;
+  }
+  
+  .phone-grid {
+    gap: 12px;
+  }
+}

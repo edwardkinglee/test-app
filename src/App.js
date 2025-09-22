@@ -1,24 +1,34 @@
-import logo from './logo.svg';
+import React, { useState } from 'react';
+import { CartProvider, useCart } from './context/CartContext';
+import Navbar from './components/Navbar';
+import PhoneList from './components/PhoneList';
+import Cart from './components/Cart';
 import './App.css';
+
+function AppContent() {
+  const { addToCart } = useCart();
+  const [searchTerm, setSearchTerm] = useState('');
+
+  const handleSearch = (term) => {
+    setSearchTerm(term);
+  };
+
+  return (
+    <div className="App">
+      <Navbar onSearch={handleSearch} />
+      <main>
+        <PhoneList onAddToCart={addToCart} searchTerm={searchTerm} />
+      </main>
+      <Cart />
+    </div>
+  );
+}
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <CartProvider>
+      <AppContent />
+    </CartProvider>
   );
 }
 

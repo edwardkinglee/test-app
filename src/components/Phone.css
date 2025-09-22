@@ -1,0 +1,136 @@
+.phone-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.phone-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.phone-image-container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.phone-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.phone-details {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.phone-header {
+  margin-bottom: 8px;
+}
+
+.phone-name {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.phone-brand {
+  color: #666;
+  font-size: 0.9em;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.phone-description {
+  color: #555;
+  font-size: 0.9em;
+  line-height: 1.4;
+  margin: 8px 0 12px 0;
+}
+
+.phone-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.spec {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85em;
+}
+
+.spec-label {
+  color: #666;
+  font-weight: 500;
+}
+
+.spec-value {
+  color: #333;
+  font-weight: 400;
+}
+
+.phone-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.phone-price {
+  font-size: 1.4em;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.add-to-cart-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 0.9em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.add-to-cart-btn:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 768px) {
+  .phone-card {
+    margin-bottom: 16px;
+  }
+  
+  .phone-details {
+    padding: 12px;
+  }
+  
+  .phone-name {
+    font-size: 1.1em;
+  }
+  
+  .add-to-cart-btn {
+    padding: 8px 12px;
+    font-size: 0.85em;
+  }
+}
